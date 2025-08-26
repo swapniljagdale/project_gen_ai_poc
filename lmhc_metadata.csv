@@ -1,0 +1,8 @@
+inbound_location,preprocess_location,file_prefix,delimiter,expected_column_list,target_table_name
+s3://dev-lmhc-datasource/common/inbound/,s3://dev-lmhc-datasource/common/preprocess/events_daily/,LMHC_EVENT_,,,event_id,event_name,event_date,event_type,event_location,event_status,product_name,indication_name,events_daily
+s3://dev-lmhc-datasource/common/inbound/,s3://dev-lmhc-datasource/common/preprocess/participants_daily/,LMHC_PARTICIPANT_,,,participant_id,event_id,hcp_id,role,attendance_status,participants_daily
+s3://dev-lmhc-datasource/common/inbound/,s3://dev-lmhc-datasource/common/preprocess/event_delete_daily/,LMHC_EVENT_DEL_,,,event_del_id,event_id,deliverable_type,deliverable_status,deliverable_date,event_delete_daily
+s3://dev-lmhc-datasource/common/inbound/,s3://dev-lmhc-datasource/common/preprocess/hcp_master_file_daily/,LMHC_hcp_master_file_,,,hcp_id,first_name,last_name,specialty,license_number,address_id,hcp_master_file_daily
+s3://dev-lmhc-datasource/common/inbound/,s3://dev-lmhc-datasource/common/preprocess/address_file_daily/,LMHC_address_file_,,,address_id,address_line1,address_line2,city,state,zip_code,country,address_file_daily
+s3://dev-lmhc-datasource/common/inbound/,s3://dev-lmhc-datasource/common/preprocess/child_attributes_daily/,LMHC_child_attributes_,,,child_attr_id,parent_id,attribute_type,attribute_value,child_attributes_daily
+s3://dev-lmhc-datasource/common/inbound/events_expenses/,s3://dev-lmhc-datasource/preprocess/events_expenses/,LMHC_EXPENSES_,|,"event_vendor_id,event_expense,event_expense_estimate,event_expense_actual",events_expenses_daily

@@ -1,0 +1,5 @@
+event_vendor_id,event_expense,event_expense_estimate,event_expense_actual
+EVT1001,Paid by Third Party,100.00,90.00
+EVT1001,Advertising Costs,500.00,400.00
+EVT1002,Paid by Third Party,200.00,250.00,
+EVT1003,Paid by Third Party,300.00,300.00,
